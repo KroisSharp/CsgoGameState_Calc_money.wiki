@@ -29,7 +29,7 @@ Next you need to add it to your launch options.
 * Right click Counter-Strike Global Offensive and click Properties
 * Set Launch options and paste: `-exec gamestate_intergration.cfg` _You might want to add -insecure to disable vac_
 
-It show look like this 
+It should look like this 
 
 ![1](https://i.imgur.com/rxtx4bu.png)
 
