@@ -14,6 +14,8 @@ But what it can help you with - should you buy that pistol / smoke, or force buy
 ## How it works
 Vavle made [State Integration](https://developer.valvesoftware.com/wiki/Counter-Strike:_Global_Offensive_Game_State_Integration) allowing programs to get information about the game, you might have seen keyboards change color depending on player health. How it works is 'gamestate_intergration.cfg' will broadcast information with `"uri" "http://localhost:3000"` this means programs can listen to port 3000 and read information from the gamestate intergration, this allows the program to i.g: read player money. 
 
+This is using a library made by [rakijah](https://github.com/rakijah/) see the library [here](https://github.com/rakijah/CSGSI)
+
 # Setup
 ## Download
 First download the newest build from the release page
