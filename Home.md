@@ -20,7 +20,7 @@ This is using a library made by [rakijah](https://github.com/rakijah/) see the l
 ## Download
 First download the newest build from the release page
 ## Getting the config
-Download the 'gamestate_integration_test.cfg' and place it in `\Steam\steamapps\common\Counster-Strike Global Offensive\csgo\cfg`
+after unziping 'CsgoGameState_Calc_money' locate the file the 'gamestate_integration_test.cfg' and place it in `\Steam\steamapps\common\Counster-Strike Global Offensive\csgo\cfg`
 
 [Like this](https://i.imgur.com/G4U208z.png)
 ## setting launch options
