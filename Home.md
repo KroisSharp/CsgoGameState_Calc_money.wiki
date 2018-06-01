@@ -22,7 +22,7 @@ First download the newest build from the release page
 ## Getting the config
 after unziping 'CsgoGameState_Calc_money' locate the file the 'gamestate_integration_Money.cfg' and place it in `\Steam\steamapps\common\Counster-Strike Global Offensive\csgo\cfg`
 
-[Like this](https://i.imgur.com/G4U208z.png)
+[Like this](https://i.imgur.com/f7r2t19.png)
 ## setting launch options
 Next you need to add it to your launch options. 
 * Open the Steam client navigate to library 
